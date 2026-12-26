@@ -31,11 +31,11 @@ English | [简体中文](./README_zh.md)
     <!-- steam-box start -->
 #### <a href="https://gist.github.com/ad59ff5a561899435bbc24f423a40667" target="_blank">🎮 Steam playtime leaderboard</a>
 ```text
-🔫 Counter-Strike 2                 🕘 2280 hrs 17 mins
+🔫 Counter-Strike 2                 🕘 2282 hrs 33 mins
 💻 Wallpaper Engine                 🕘 346 hrs 49 mins
 🎮 Grand Theft Auto V Enhanced      🕘 109 hrs 20 mins
 🎮 Persona 5 Royal                  🕘 69 hrs 4 mins
-🚓 Grand Theft Auto V Legacy        🕘 65 hrs 44 mins
+🎮 Project Zomboid                  🕘 66 hrs 9 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
