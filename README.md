@@ -34,7 +34,7 @@ English | [简体中文](./README_zh.md)
 🔫 Counter-Strike 2                 🕘 2294 hrs 56 mins
 💻 Wallpaper Engine                 🕘 346 hrs 49 mins
 🎮 Grand Theft Auto V Enhanced      🕘 109 hrs 20 mins
-🎮 Project Zomboid                  🕘 73 hrs 26 mins
+🎮 Project Zomboid                  🕘 77 hrs 18 mins
 🎮 Persona 5 Royal                  🕘 69 hrs 4 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
